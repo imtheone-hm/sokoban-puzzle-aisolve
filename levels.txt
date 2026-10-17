@@ -1,0 +1,96 @@
+OOOOOO
+O    O
+O B SO
+OR   O
+OOOOOO
+---
+OOOOOOO
+ORBS  O
+O BS  O
+OOOOOOO
+---
+OOOOOOOO
+O      O
+O B    O
+O.S B  O
+OOOOOOOO
+---
+OOOOOOOO
+O      O
+O  OO  O
+O R B S O
+O  B   O
+O  S   O
+OOOOOOOO
+---
+OOOOOOOOO
+O   O   O
+O S B   O
+O  OOO  O
+O S B R O
+O       O
+OOOOOOOOO
+---
+OOOOOOOOOO
+OO      OO
+O S OOO  O
+O S  B   O
+O    B R O
+OO      OO
+OOOOOOOOOO
+---
+OOOOOOOOOO
+OO      OO
+O   B    O
+O  SSS B O
+O   B  R O
+OO      OO
+OOOOOOOOOO
+---OOOOOO
+O    O
+O B SO
+OR   O
+OOOOOO
+---
+OOOOOOO
+ORBS  O
+O BS  O
+OOOOOOO
+---
+OOOOOOOO
+O      O
+O B    O
+O.S B  O
+OOOOOOOO
+---
+OOOOOOOO
+O      O
+O  OO  O
+O R B S O
+O  B   O
+O  S   O
+OOOOOOOO
+---
+OOOOOOOOO
+O   O   O
+O S B   O
+O  OOO  O
+O S B R O
+O       O
+OOOOOOOOO
+---
+OOOOOOOOOO
+OO      OO
+O S OOO  O
+O S  B   O
+O    B R O
+OO      OO
+OOOOOOOOOO
+---
+OOOOOOOOOO
+OO      OO
+O   B    O
+O  SSS B O
+O   B  R O
+OO      OO
+OOOOOOOOOO
