@@ -3,20 +3,16 @@ class Node:
         self.state = state
         self.parent = parent
         self.action = action
-        
         if self.parent is not None:
             self.g = self.parent.g + 1
         else:
             self.g = 0
-            
-        self.f = 0 
+        self.f = 0
 
     def setF(self, heuristic_value):
-        """Calculates the fitness function f = g + h"""
         self.f = self.g + heuristic_value
 
     def __lt__(self, other):
-        """Allows the Priority Queue to sort nodes by their 'f' score."""
         return self.f < other.f
 
     def getPath(self):
